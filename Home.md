@@ -1,3 +1,3 @@
 # Welcome to the d3pomodoro wiki!
 
-** Nothing here at the moment...
+`Nothing here at the moment...`
